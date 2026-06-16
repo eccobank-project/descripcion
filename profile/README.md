@@ -13,7 +13,7 @@ El sistema se desarrolla con **React, React Native y Supabase (PostgreSQL)**, in
 
 - **Backend & Database Engineer** → Mda  
 - **Frontend Architect & UI/UX Designer** → Deus (https://github.com/Lostovayne) 
-- **Project Coordinator** → Franklin Bustamante 
+- **Project Coordinator** → Jhon Bustamante 
 
 ---
 Página web: https://eccocausa.com/
